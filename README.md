@@ -93,3 +93,12 @@ This project helped me practice:
 - Client-side routing
 - Derived state
 - Testing user interactions
+
+## Project limitations
+
+This project is an educational e-commerce frontend
+that uses the Fake Store API for product data.
+
+It does not implement a dedicated backend,
+user authentication, payment processing, or
+commercial order management.
