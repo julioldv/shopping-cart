@@ -2,6 +2,20 @@
 
 A responsive shopping cart application built with React and TypeScript.
 
+## Live Demo
+
+[View Live Demo](https://shopping-cart-jcl-298d.vercel.app/)
+
+## Screenshots
+
+### Product catalog
+
+![Product catalog](docs/screenshots/shop.png)
+
+### Shopping cart
+
+![Shopping cart](docs/screenshots/cart.png)
+
 ## Features
 
 - Browse products fetched from a public API
@@ -23,9 +37,14 @@ A responsive shopping cart application built with React and TypeScript.
 - CSS
 - Fake Store API
 
-## Live Demo
+## Architecture and engineering decisions
 
-[View Live Demo](https://shopping-cart-jcl-298d.vercel.app/)
+- **Component-based architecture:** reusable React components with clear responsibilities.
+- **Typed data flow:** TypeScript interfaces and types for component props, products, and shopping cart state.
+- **State management:** shared cart state managed through state lifting and prop-based communication.
+- **Derived state:** cart totals and item counts calculated from existing state rather than stored separately.
+- **API integration:** asynchronous product fetching with loading and error handling.
+- **Client-side routing:** navigation between pages using React Router.
 
 ## Running Locally
 
@@ -44,6 +63,23 @@ npm run test
 npm run test:run
 npm run lint
 npm run build
+```
+
+## Testing
+
+The application uses Vitest and React Testing Library
+to validate component behavior and user interactions.
+
+Run tests in watch mode:
+
+```bash
+npm run test
+```
+
+Run the test suite once:
+
+```bash
+npm run test:run
 ```
 
 ## What I Practiced
